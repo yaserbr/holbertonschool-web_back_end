@@ -52,6 +52,9 @@ class Server:
                 data.append(indexed[current])
             current += 1
 
+        while current < total and current not in indexed:
+            current += 1
+
         return {
             "index": index,
             "data": data,
